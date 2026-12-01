@@ -1,0 +1,1 @@
+<resources><style name="OneClickTheme" parent="android:style/Theme.Material.NoActionBar"><item name="android:windowSplashScreenBackground">#0B1424</item><item name="android:windowSplashScreenAnimatedIcon">@drawable/oneclick_logo</item><item name="android:windowBackground">#0B1424</item><item name="android:colorAccent">#60A5FA</item></style></resources>
