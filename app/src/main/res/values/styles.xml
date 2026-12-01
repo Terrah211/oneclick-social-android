@@ -1,0 +1,1 @@
+<resources><style name="OneClickTheme" parent="android:style/Theme.Material.NoActionBar"><item name="android:windowBackground">@drawable/startup</item><item name="android:colorAccent">#60A5FA</item></style></resources>
